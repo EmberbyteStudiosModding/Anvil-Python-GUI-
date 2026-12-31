@@ -44,7 +44,7 @@ class AnvilWindow:
     def __init__(self):
         self.root = None
         self._display = ""
-        self._title = "AnvilBot"
+        self._title = "Anvil"
         self._size = (500, 300)
         self._bg = "white"
         self._color = "black"
