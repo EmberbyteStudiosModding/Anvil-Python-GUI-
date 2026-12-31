@@ -38,11 +38,11 @@ It uses Tkinter as its base for creating windows, but makes it easier to use wit
 - Tkinter installed.
 - AnvilBot library installed or available in the project folder.
 
-# Examples
+## Examples
 
 The following are examples of what can be done in this library.
 
-## Window Example
+### Window Example
 
 ```python
 import Anvil as Anvil
@@ -59,7 +59,7 @@ Anvil.win()
 "Anvil." sets it in the library, "win." sets it in the windows part of the library, and "title, size, bg, color, or display" 
 choose the title, size of the window, background color, text color, and the text displayed in the window.
 
-## Window Variable Example
+### Window Variable Example
 
 ```python
 import Anvil as Anvil
@@ -71,7 +71,7 @@ Anvil.win.display = (f"{EmberbyteStudios}")
 ```
 Variables can be inputted into windows just like Tkinter.
 
-## Simple Chatbot Example
+### Simple Chatbot Example
 
 ```python
 import Anvil as Anvil
