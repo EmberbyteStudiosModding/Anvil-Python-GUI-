@@ -79,6 +79,6 @@ The Chatbot can only answer greetings such as "Hi" or "Hello".
 
 ## Goal
 
-My goal with AnvilBot is to make creating Python windows easier for beginners. Instead of having to learn all of Tkinter immediately, people can use simple AnvilBot commands to get started and build their own projects.
+My goal with Anvil is to make creating Python windows easier for beginners. Instead of having to learn all of Tkinter immediately, people can use simple AnvilBot commands to get started and build their own projects.
 
 More features will hopefully be added in the future!
