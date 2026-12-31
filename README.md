@@ -41,7 +41,7 @@ It uses Tkinter as its base for creating windows, but makes it easier to use wit
 ## Example
 
 ```python
-import AnvilBot as Anvil
+import Anvil as Anvil
 
 Anvil.win.title = "My First App"
 Anvil.win.size = (600, 400)
