@@ -27,7 +27,7 @@ It uses Tkinter as its base for creating windows, but makes it easier to use wit
 
 ### 3. Easy Installation and Usage
 
-- Import the library using `import AnvilBot as Anvil`.
+- Import the library using `import Anvil as Anvil`.
 - Simple commands that are easy to understand.
 - Uses Python and Tkinter.
 - Designed to help beginners learn how to make Python windows.
