@@ -57,7 +57,7 @@ Anvil.win()
 ```
 
 "Anvil." sets it in the library, "win." sets it in the windows part of the library, and "title, size, bg, color, or display" 
-choose the title, size of the window, background color, text color, and the text displayed in the window.
+choose the title, size of the window, background color, text color, or the text displayed in the window.
 
 ### Window Variable Example
 
