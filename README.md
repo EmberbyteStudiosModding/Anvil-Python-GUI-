@@ -52,6 +52,17 @@ Anvil.win.display = "Hello World!"
 Anvil.win()
 ```
 
+## Variable Example
+
+```python
+import Anvil as Anvil
+
+EmberbyteStudios = 9
+
+Anvil.win.display = (f"{EmberbyteStudios}")
+
+```
+
 ## Goal
 
 My goal with AnvilBot is to make creating Python windows easier for beginners. Instead of having to learn all of Tkinter immediately, people can use simple AnvilBot commands to get started and build their own projects.
