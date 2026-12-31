@@ -4,7 +4,7 @@ import random
 
 
 # =========================
-# ANVILBOT CHATBOT
+# ANVIL CHATBOT
 # =========================
 
 responses = {
@@ -36,7 +36,7 @@ def rep():
 
 
 # =========================
-# ANVILBOT WINDOW SYSTEM
+# ANVIL WINDOW SYSTEM
 # =========================
 
 class AnvilWindow:
