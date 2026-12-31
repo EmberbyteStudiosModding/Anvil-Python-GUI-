@@ -38,6 +38,10 @@ It uses Tkinter as its base for creating windows, but makes it easier to use wit
 - Tkinter installed.
 - AnvilBot library installed or available in the project folder.
 
+# Examples
+
+The following are examples of what can be done in this library.
+
 ## Window Example
 
 ```python
