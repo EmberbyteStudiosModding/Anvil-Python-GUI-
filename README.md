@@ -1,6 +1,6 @@
-# AnvilBot – Python Library
+# Anvil – Python Library
 
-AnvilBot is a Python library that makes it easier to create windows and simple chatbot systems without having to write tons of code.
+Anvil is a Python library that makes it easier to create windows and simple chatbot systems without having to write tons of code.
 
 It uses Tkinter as its base for creating windows, but makes it easier to use with simple commands.
 
