@@ -65,7 +65,7 @@ EmberbyteStudios = 9
 Anvil.win.display = (f"{EmberbyteStudios}")
 
 ```
-Variables can be inputted into windows just like Tkinter does.
+Variables can be inputted into windows just like Tkinter.
 
 ## Simple Chatbot Example
 
